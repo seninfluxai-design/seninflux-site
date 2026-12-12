@@ -652,3 +652,7 @@ a.ab-c:hover{transform:translateY(-4px);border-color:var(--cy)}
 
 .lg2-tabs a.on{background:linear-gradient(135deg,#087bff,#762bff);border-color:transparent;color:#fff}
 .lg2 h2.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+.lg2-h p{margin-left:auto!important;margin-right:auto!important;text-align:center!important;max-width:640px}
+.lg2 .up{text-align:center}
+.lg2 section{margin-top:40px}
