@@ -649,3 +649,6 @@ a.ab-c:hover{transform:translateY(-4px);border-color:var(--cy)}
 .lg2 b{color:#fff}.lg2 a{color:var(--cy)}
 .lg2 .dl{display:grid;grid-template-columns:170px 1fr;gap:8px 18px}.lg2 .dl dt{color:var(--mut);font-size:14px}.lg2 .dl dd{margin:0;color:#e6ecff;font-size:15.5px}
 @media(max-width:560px){.lg2 .dl{grid-template-columns:1fr;gap:0}.lg2 .dl dt{margin-top:10px}.lg2 article{padding:18px}}
+
+.lg2-tabs a.on{background:linear-gradient(135deg,#087bff,#762bff);border-color:transparent;color:#fff}
+.lg2 h2.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
