@@ -593,3 +593,37 @@ a.ab-c:hover{transform:translateY(-4px);border-color:var(--cy)}
 .ab-cta .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 @media(max-width:980px){.ab-two,.ab-fd{grid-template-columns:1fr}.ab-g4,.ab-st{grid-template-columns:1fr 1fr}.ab-g3,.ab-rd{grid-template-columns:1fr}.ab-fig{max-width:460px;margin:0 auto;width:100%}}
 @media(max-width:560px){.ab-g4,.ab-st{grid-template-columns:1fr}.ab-sec{margin-top:64px}}
+
+/* ---- Services v2 ---- */
+.sv-h{text-align:center;padding:54px 0 8px;max-width:860px;margin:0 auto}
+.sv-h .crumb{font-size:14px;color:var(--mut);margin-bottom:18px}.sv-h .crumb a{color:var(--cy)}
+.sv-h h1{font-size:clamp(34px,5.6vw,62px);line-height:1.06;margin:16px 0 14px;font-weight:800;letter-spacing:-.02em}
+.sv-h p{color:var(--mut);font-size:18px;margin:0 auto 26px;max-width:660px}
+.sv-h .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.sv-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:46px}
+.sv-nav a{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:16px 18px;background:rgba(20,30,90,.35);color:inherit;transition:transform .25s,border-color .25s}
+.sv-nav a:hover{transform:translateY(-3px);border-color:var(--cy)}
+.sv-nav svg{width:38px;height:38px;flex:none;stroke:var(--cy);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sv-nav small{display:block;font:700 11px var(--body);letter-spacing:.16em;color:var(--cy)}
+.sv-nav b{font-size:15px;line-height:1.3;color:#fff}
+.sv-list{display:grid;gap:22px;margin-top:70px}
+.sv3{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(20px,3.4vw,46px);border:1px solid var(--line);border-radius:30px;padding:clamp(22px,3.4vw,40px);background:linear-gradient(160deg,rgba(37,99,235,.12),rgba(20,30,90,.4));scroll-margin-top:96px}
+.sv3 .no{font:800 15px var(--body);letter-spacing:.2em;color:var(--cy)}
+.sv3 .ico{width:62px;height:62px;border-radius:20px;background:linear-gradient(135deg,rgba(0,217,255,.2),rgba(118,43,255,.3));display:flex;align-items:center;justify-content:center;margin:14px 0 18px}
+.sv3 .ico svg{width:34px;height:34px;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sv3 h2{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:0 0 12px;font-weight:800;letter-spacing:-.01em}
+.sv3 .ds{color:#c7d2f5;font-size:16.5px;line-height:1.65;margin:0 0 20px}
+.sv3 .ac{display:flex;gap:10px;flex-wrap:wrap}
+.sv3 ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.sv3 li{position:relative;padding-left:24px;color:#dbe4ff;font-size:14.5px;line-height:1.45}
+.sv3 li:before{content:"";position:absolute;left:0;top:5px;width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--cy),#762bff)}
+.sv3 .id{margin-top:20px;border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:rgba(5,8,23,.5);font-size:14px;color:var(--mut);line-height:1.55}
+.sv3 .id b{color:var(--cy);font:700 11px var(--body);letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:4px}
+.sv3 .nt2{margin-top:12px;font-size:13.5px;color:#9fb0e6;font-style:italic}
+.sv-pk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.sv-pk a{border:1px solid var(--line);border-radius:22px;padding:22px;background:rgba(20,30,90,.35);color:inherit;transition:transform .25s,border-color .25s;display:block}
+.sv-pk a:hover{transform:translateY(-4px);border-color:var(--cy)}
+.sv-pk b{display:block;font-size:17px;margin-bottom:6px}.sv-pk span{color:var(--mut);font-size:14.5px;line-height:1.55;display:block}
+.sv-pk a.hot{border-color:rgba(0,217,255,.55);background:linear-gradient(160deg,rgba(0,217,255,.12),rgba(20,30,90,.4))}
+@media(max-width:980px){.sv-nav{grid-template-columns:1fr 1fr}.sv3{grid-template-columns:1fr}.sv-pk{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.sv-nav,.sv-pk{grid-template-columns:1fr}.sv3 ul{grid-template-columns:1fr}.sv3 .ac .btn{width:100%;justify-content:center;text-align:center}}
