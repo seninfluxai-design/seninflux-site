@@ -489,6 +489,13 @@ h1.hh{font-size:clamp(30px,3.6vw,50px)!important;margin:0 0 14px!important}
 @media(max-width:900px){.rl-feat{grid-template-columns:1fr}.rl-pr{grid-template-columns:1fr}}
 @media(max-width:560px){.rl-g{grid-template-columns:repeat(2,1fr);gap:12px}.rl-c.w{grid-column:span 2}.rl-cap b{font-size:14px}.rl-c .rl-play{width:44px;height:44px;margin:-22px 0 0 -22px}.rl-play::before{border-left-width:14px;border-top-width:9px;border-bottom-width:9px}.rl-tag,.rl-dur{font-size:10px;padding:5px 9px}}
 
+/* ---- Aïcha vidéo ---- */
+.av .chip{z-index:3}.av .c1{left:-8px}.av .c2{right:-8px}@media(max-width:1000px){.av .chip{display:none}}
+.av .av-v{position:relative;z-index:2;width:min(100%,320px);aspect-ratio:9/16;object-fit:cover;border-radius:28px;border:1px solid var(--line);background:#0a1030;box-shadow:0 30px 70px -25px rgba(8,123,255,.6);display:block}
+.ab-fig.vid{aspect-ratio:auto;max-width:340px;margin:0 auto;background:#0a1030}.ab-fig.vid:after{display:none}
+.ab-fig.vid video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
+.ab-fig.vid figcaption{position:static;padding:16px 18px 18px}
+
 /* ---- Contact v2 ---- */
 .cn-h{text-align:center;padding:54px 0 8px;max-width:820px;margin:0 auto}
 .cn-h .crumb{font-size:14px;color:var(--mut);margin-bottom:18px}.cn-h .crumb a{color:var(--cy)}
