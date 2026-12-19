@@ -564,6 +564,15 @@ h1.hh{font-size:clamp(30px,3.6vw,50px)!important;margin:0 0 14px!important}
 .rfl.fx{position:fixed;left:0;right:0;top:var(--hh,69px);margin:0;z-index:30;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 @media(min-width:1100px){.rfl.fx{padding-left:calc((100vw - min(100vw,1180px))/2 + 16px)}}
 
+.rf .s{display:none}
+@media(max-width:900px){
+.rfl{overflow:visible;justify-content:space-between;gap:6px;padding-top:10px;padding-bottom:10px}
+.rf{flex:1 1 auto;justify-content:center;padding:0 8px;min-height:40px;font-size:13px}
+.rf .l{display:none}.rf .s{display:inline}
+}
+
+@media(max-width:400px){.rfl{gap:4px}.rf{padding:0 5px;font-size:12px;min-height:38px}}
+
 /* ---- Contact v2 ---- */
 .cn-h{text-align:center;padding:54px 0 8px;max-width:820px;margin:0 auto}
 .cn-h .crumb{font-size:14px;color:var(--mut);margin-bottom:18px}.cn-h .crumb a{color:var(--cy)}
