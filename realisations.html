@@ -16,7 +16,7 @@
 <!--/seo-->
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=18">
 </head><body>
 <div class="glow"></div>
 <header><div class="wrap nav" id="nav">
@@ -60,11 +60,6 @@ if(m){document.getElementById('rlx').addEventListener('click',close);m.addEventL
 var fb=[].slice.call(document.querySelectorAll('.rf')),cs=[].slice.call(document.querySelectorAll('.rc'));
 function lay(f){var n=0;cs.forEach(function(c){var ok=(f==='all'||c.getAttribute('data-cat')===f);c.hidden=!ok;c.classList.remove('big');if(ok)n++})}
 fb.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');fb.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on?'true':'false');x.classList.toggle('on',on)});lay(f)})});
-var bar=document.querySelector('.rfl'),sen=document.getElementById('galerie'),hd=document.querySelector('header');
-function stick(){if(!bar||!sen)return;var h=hd?hd.getBoundingClientRect().height:68,fx=bar.classList.contains('fx'),top=(fx?sen:bar).getBoundingClientRect().top;
- if(!fx&&top<=h){sen.style.height=(bar.offsetHeight+18+32)+'px';bar.style.setProperty('--hh',h+'px');bar.classList.add('fx')}
- else if(fx&&sen.getBoundingClientRect().top>h-1){bar.classList.remove('fx');sen.style.height=''}}
-window.addEventListener('scroll',stick,{passive:true});window.addEventListener('resize',stick);stick();
 lay('all');
 })();</script>
 </main>
