@@ -886,7 +886,7 @@ body{overflow-x:clip}
 .hero{isolation:isolate}
 .hero .visual.d3{display:none!important}
 .hbg{position:absolute;z-index:-1;top:-110px;bottom:-60px;left:calc(50% - 50vw);width:100vw;pointer-events:none;
-background:linear-gradient(90deg,#0a0828 0%,rgba(10,8,40,.93) 28%,rgba(10,8,40,.5) 52%,rgba(10,8,40,.08) 78%,rgba(10,8,40,0) 100%),linear-gradient(180deg,rgba(10,8,40,.55) 0%,rgba(10,8,40,0) 22%,rgba(10,8,40,0) 62%,#0a0828 100%),url(media/hero-ville-produits.jpg) 62% center/cover no-repeat}
+background:linear-gradient(90deg,#0a0828 0%,rgba(10,8,40,.9) 34%,rgba(10,8,40,.45) 52%,rgba(10,8,40,0) 70%,rgba(10,8,40,0) 100%),linear-gradient(180deg,rgba(10,8,40,.55) 0%,rgba(10,8,40,0) 22%,rgba(10,8,40,0) 62%,#0a0828 100%),url(media/hero-aicha-ville.jpg) right top/cover no-repeat}
 @media(min-width:981px){.hero{grid-template-columns:minmax(0,680px)!important;min-height:700px;align-content:center}}
-@media(max-width:980px){.hero{padding-bottom:400px}.hbg{top:-90px;background:linear-gradient(180deg,#0a0828 0%,rgba(10,8,40,.95) 52%,rgba(10,8,40,.2) 80%,#0a0828 100%),url(media/hero-ville-produits.jpg) 74% bottom/auto 400px no-repeat,#0a0828}}
+@media(max-width:980px){.hero{padding-bottom:400px}.hbg{top:-90px;background:linear-gradient(180deg,#0a0828 0%,rgba(10,8,40,.95) 52%,rgba(10,8,40,.2) 80%,#0a0828 100%),url(media/hero-aicha-ville.jpg) 90% bottom/auto 400px no-repeat,#0a0828}}
 .hero .visual.hp.d3{display:none!important}
