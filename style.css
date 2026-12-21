@@ -886,7 +886,31 @@ body{overflow-x:clip}
 .hero{isolation:isolate}
 .hero .visual.d3{display:none!important}
 .hbg{position:absolute;z-index:-1;top:-110px;bottom:-60px;left:calc(50% - 50vw);width:100vw;pointer-events:none;
-background:linear-gradient(90deg,#0a0828 0%,rgba(10,8,40,.9) 34%,rgba(10,8,40,.45) 52%,rgba(10,8,40,0) 70%,rgba(10,8,40,0) 100%),linear-gradient(180deg,rgba(10,8,40,.55) 0%,rgba(10,8,40,0) 22%,rgba(10,8,40,0) 62%,#0a0828 100%),url(media/hero-aicha-ville.jpg) right top/cover no-repeat}
+background:linear-gradient(90deg,#0a0828 0%,rgba(10,8,40,.8) 30%,rgba(10,8,40,.3) 48%,rgba(10,8,40,0) 64%),linear-gradient(180deg,rgba(10,8,40,.55) 0%,rgba(10,8,40,0) 22%,rgba(10,8,40,0) 62%,#0a0828 100%),url(media/hero-ville-moderne.jpg) right center/cover no-repeat}
 @media(min-width:981px){.hero{grid-template-columns:minmax(0,680px)!important;min-height:700px;align-content:center}}
-@media(max-width:980px){.hero{padding-bottom:400px}.hbg{top:-90px;background:linear-gradient(180deg,#0a0828 0%,rgba(10,8,40,.95) 52%,rgba(10,8,40,.2) 80%,#0a0828 100%),url(media/hero-aicha-ville.jpg) 90% bottom/auto 400px no-repeat,#0a0828}}
+@media(max-width:980px){.hero{padding-bottom:400px}.hbg{top:-90px;background:linear-gradient(180deg,#0a0828 0%,rgba(10,8,40,.95) 52%,rgba(10,8,40,.2) 80%,#0a0828 100%),url(media/hero-ville-moderne.jpg) 70% bottom/auto 400px no-repeat,#0a0828}}
 .hero .visual.hp.d3{display:none!important}
+.s3{position:absolute;z-index:2;top:0;bottom:0;right:0;width:56%;perspective:1500px;pointer-events:none}
+.s3 .g{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .25s ease-out}
+.gc{position:absolute;width:168px;aspect-ratio:9/16;border-radius:18px;overflow:hidden;transform-style:preserve-3d;pointer-events:auto;
+ border:1.5px solid rgba(77,227,240,.55);box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 34px rgba(77,227,240,.28),inset 0 0 0 1px rgba(255,255,255,.12);animation:fl3 7s ease-in-out infinite}
+.gc img{width:100%;height:100%;object-fit:cover;display:block}
+.gc:after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(255,255,255,0) 40%,rgba(13,10,51,.55))}
+.gc b{position:absolute;left:10px;right:10px;bottom:10px;z-index:2;font:700 11px/1.25 Montserrat,Inter,sans-serif;letter-spacing:.5px;color:#fff;text-shadow:0 2px 8px #000}
+.gc b i{display:block;font-style:normal;font-weight:600;color:#4de3f0;font-size:9px;letter-spacing:2px;margin-bottom:3px}
+.gc em{position:absolute;z-index:2;top:10px;right:10px;width:30px;height:30px;border-radius:50%;background:rgba(13,10,51,.6);border:1px solid #4de3f0;display:flex;align-items:center;justify-content:center;font-style:normal;color:#4de3f0;font-size:11px}
+.gc.a{left:6%;top:58%;transform:rotateY(24deg) rotateZ(-4deg) translateZ(70px)}
+.gc.b{right:3%;top:12%;width:190px;transform:rotateY(-22deg) rotateZ(3deg) translateZ(110px);animation-delay:-2s}
+.gc.c{right:17%;top:60%;width:150px;transform:rotateY(-16deg) rotateZ(-2deg) translateZ(40px);animation-delay:-4s}
+@keyframes fl3{0%,100%{translate:0 0}50%{translate:0 -16px}}
+.cube{position:absolute;left:14%;top:14%;width:84px;height:84px;transform-style:preserve-3d;animation:cb 16s linear infinite}
+.cube i{position:absolute;inset:0;border:1.5px solid rgba(77,227,240,.8);background:rgba(77,227,240,.06);box-shadow:0 0 18px rgba(77,227,240,.35)}
+.cube i:nth-child(1){transform:translateZ(42px)}.cube i:nth-child(2){transform:rotateY(180deg) translateZ(42px)}.cube i:nth-child(3){transform:rotateY(90deg) translateZ(42px)}.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(42px)}.cube i:nth-child(5){transform:rotateX(90deg) translateZ(42px)}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(42px)}
+@keyframes cb{from{transform:rotateX(-24deg) rotateY(0)}to{transform:rotateX(-24deg) rotateY(360deg)}}
+.grid3{position:absolute;left:-10%;right:-10%;bottom:-6%;height:42%;transform:rotateX(72deg);transform-origin:50% 100%;
+ background:repeating-linear-gradient(90deg,rgba(77,227,240,.35) 0 1px,transparent 1px 64px),repeating-linear-gradient(0deg,rgba(169,155,255,.3) 0 1px,transparent 1px 64px);
+ -webkit-mask-image:radial-gradient(70% 90% at 50% 100%,#000,transparent 75%);mask-image:radial-gradient(70% 90% at 50% 100%,#000,transparent 75%);opacity:.7}
+.chip3{position:absolute;padding:9px 16px;border-radius:30px;background:rgba(20,15,72,.55);backdrop-filter:blur(8px);border:1px solid rgba(169,155,255,.5);font:700 12px Montserrat,Inter,sans-serif;letter-spacing:2px;color:#fff;animation:fl3 6s ease-in-out infinite}
+.chip3 span{color:#4de3f0}
+@media(max-width:980px){.s3{display:none}}
+@media(prefers-reduced-motion:reduce){.gc,.cube,.chip3{animation:none}}
