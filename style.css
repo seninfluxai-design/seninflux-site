@@ -929,3 +929,4 @@ background:linear-gradient(90deg,#0a0828 0%,rgba(10,8,40,.8) 30%,rgba(10,8,40,.3
 .zqk{padding:0 6vw;margin:26px 0 6px;color:#a99bff;font-size:12px;letter-spacing:.24em;font-weight:700;text-transform:uppercase}
 @media(max-width:700px){.zql{height:56px}.zql img{height:40px}.zql.w{font-size:14px}}}
 @media(prefers-reduced-motion:reduce){.zqt{animation:none}.zqr{overflow-x:auto}.zqd{display:none}}
+.zql.tb img{height:84px;margin:-8px 0}@media(max-width:700px){.zql.tb img{height:64px}}
