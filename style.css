@@ -960,3 +960,7 @@ a:hover{color:#ffd9a0}
 @media(max-width:700px){.lh{min-height:0;background-position:80% top;background-size:auto 520px;background-repeat:no-repeat;background-color:#0e1230}.lh:before{background:linear-gradient(to top,#0e1230 52%,rgba(14,18,48,.2) 80%)}.lh:after{display:none}.lhc{padding-top:430px;padding-bottom:50px}.lh p{font-size:16px}}
 header .btn,header .btn.p,.nav .btn{background:linear-gradient(100deg,#f8d49a,#f2a65e 55%,#e0788c)!important;color:#1a1235!important}
 .btn.o{background:transparent}
+
+.lgsw{display:inline-flex;align-items:center;font-weight:700;font-size:12px;letter-spacing:.1em;padding:8px 12px;border:1px solid rgba(242,189,107,.55);border-radius:999px;color:#f2bd6b;text-decoration:none;white-space:nowrap;line-height:1}
+.lgsw:hover{background:rgba(242,189,107,.12)}
+@media(max-width:520px){.lgsw{padding:7px 10px;font-size:11px}}
