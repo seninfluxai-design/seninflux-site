@@ -1038,3 +1038,5 @@ header .btn,header .btn.p,.nav .btn{background:linear-gradient(100deg,#f8d49a,#f
 .hx h1 em{font-style:italic;color:#f2bd6b}
 @media(max-width:900px){.im-g,.im-og{grid-template-columns:1fr}.im-v video{max-height:440px}.im-st{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.im-st{grid-template-columns:1fr}}
+.im-og{grid-template-columns:repeat(2,1fr)!important}.im-pdf{display:block;text-align:center;margin-top:12px;font-size:13px;color:#f2bd6b;text-decoration:underline}
+@media(max-width:900px){.im-og{grid-template-columns:1fr!important}}
