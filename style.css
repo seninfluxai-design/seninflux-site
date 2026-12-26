@@ -1040,3 +1040,8 @@ header .btn,header .btn.p,.nav .btn{background:linear-gradient(100deg,#f8d49a,#f
 @media(max-width:560px){.im-st{grid-template-columns:1fr}}
 .im-og{grid-template-columns:repeat(2,1fr)!important}.im-pdf{display:block;text-align:center;margin-top:12px;font-size:13px;color:#f2bd6b;text-decoration:underline}
 @media(max-width:900px){.im-og{grid-template-columns:1fr!important}}
+/* nouveau logo */
+.logo{display:inline-flex;align-items:center;line-height:0}
+.logo img{height:46px;width:auto;display:block}
+.ft .logo img{height:60px}
+@media(max-width:760px){.logo img{height:38px}.ft .logo img{height:54px}}
