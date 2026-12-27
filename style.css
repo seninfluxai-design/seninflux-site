@@ -1050,3 +1050,6 @@ header .btn,header .btn.p,.nav .btn{background:linear-gradient(100deg,#f8d49a,#f
 
 .hx>.hx-ia{position:absolute;right:max(16px,calc(50vw - 590px));bottom:18px;left:auto;max-width:none;z-index:3;font-size:12px;font-weight:600;letter-spacing:.02em;color:#f8d49a;background:rgba(14,18,48,.72);border:1px solid rgba(248,212,154,.35);padding:6px 12px;border-radius:999px}
 @media(max-width:640px){.hx>.hx-ia{left:16px;right:auto;bottom:12px;font-size:11px}}
+
+.vs-g{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}.vs-g figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid rgba(248,212,154,.2);background:#0e1230}.vs-g figure:first-child{grid-column:1/-1}.vs-g img{display:block;width:100%;height:auto}.vs-c{margin:14px 0 0;font-size:14px;color:#aeb2d8;text-align:center}
+@media(max-width:640px){.vs-g{grid-template-columns:1fr}}
