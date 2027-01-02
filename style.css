@@ -1075,3 +1075,9 @@ header .btn,header .btn.p,.nav .btn{background:linear-gradient(100deg,#f8d49a,#f
 .yt-s .yt-v iframe,.yt-s .yt-v .yt-btn{position:absolute;inset:0;width:100%;height:100%;border:0}
 .yt-s .yt-btn{background-size:cover;background-position:center}
 @media(max-width:760px){.yt-s{grid-template-columns:1fr}.yt-s .yt-v{order:2}}
+
+.yt-2{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:24px;margin-top:26px;justify-content:start}
+.yt-2 .yt-v{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#090c22;box-shadow:0 18px 50px rgba(0,0,0,.4);width:100%}
+.yt-2 .yt-v iframe,.yt-2 .yt-v .yt-btn{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-2 .yt-btn{background-size:cover;background-position:center}
+@media(max-width:640px){.yt-2{grid-template-columns:1fr 1fr;gap:12px}.yt-2 .yt-play{transform:scale(.65)}.yt-2 .yt-cap{font-size:.8rem}}
