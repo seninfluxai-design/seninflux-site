@@ -1068,3 +1068,10 @@ header .btn,header .btn.p,.nav .btn{background:linear-gradient(100deg,#f8d49a,#f
 .yt-play svg{width:30px;height:30px;fill:#0e1230;margin-left:4px}
 .yt-cap{position:absolute;left:16px;bottom:14px;right:16px;text-align:left;font-weight:600;font-size:.95rem;text-shadow:0 2px 10px rgba(0,0,0,.7)}
 .yt-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+
+/* Short YouTube vertical */
+.yt-s{display:grid;grid-template-columns:1.2fr minmax(230px,320px);gap:36px;align-items:center}
+.yt-s .yt-v{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#090c22;box-shadow:0 18px 50px rgba(0,0,0,.4);max-width:320px;width:100%;justify-self:center}
+.yt-s .yt-v iframe,.yt-s .yt-v .yt-btn{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-s .yt-btn{background-size:cover;background-position:center}
+@media(max-width:760px){.yt-s{grid-template-columns:1fr}.yt-s .yt-v{order:2}}
